@@ -400,9 +400,11 @@ Runs the Jest test suite.
 
 **Kelvin Oppong Agyeman**
 
-Computer Science Student
+Software Engineer | Backend Development
 
-Kwame Nkrumah University of Science and Technology (KNUST)
+- **GitHub:** [GitHub Profile](https://github.com/kelvin-agyeman)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kelvin-agyeman-83b2142a7)
+- **Email:** kelvinagyeman11@gmail.com
 
 ---
 
