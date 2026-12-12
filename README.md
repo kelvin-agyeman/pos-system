@@ -625,7 +625,7 @@ The application components can be deployed using the following platforms:
 
 | Component | Platform | URL                                                |
 | --------- | -------- | -------------------------------------------------- |
-| Frontend  | Vercel   | [VIN POS System](ttps://vin-pos-system.vercel.app) |
+| Frontend  | Vercel   | [VIN POS System](https://vin-pos-system.vercel.app) |
 | Backend   | Render   | [Backend API](https://vin-pos-system.onrender.com) |
 | Database  | Neon     | Hosted PostgreSQL database                         |
 
