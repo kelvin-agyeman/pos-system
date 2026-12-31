@@ -281,6 +281,7 @@ pos-system/
 |   |   |-- types/
 |   |   |-- utils/
 |   |   |-- validators/
+|   |   `-- app.ts
 |   |   `-- server.ts
 |   |-- generated/
 |   |-- .env
@@ -623,11 +624,11 @@ The repository currently does not contain a populated automated test suite. Func
 
 The application components can be deployed using the following platforms:
 
-| Component | Platform | URL                                                |
-| --------- | -------- | -------------------------------------------------- |
+| Component | Platform | URL                                                 |
+| --------- | -------- | --------------------------------------------------- |
 | Frontend  | Vercel   | [VIN POS System](https://vin-pos-system.vercel.app) |
-| Backend   | Render   | [Backend API](https://vin-pos-system.onrender.com) |
-| Database  | Neon     | Hosted PostgreSQL database                         |
+| Backend   | Render   | [Backend API](https://vin-pos-system.onrender.com)  |
+| Database  | Neon     | Hosted PostgreSQL database                          |
 
 ### Deployment Notes
 
