@@ -383,6 +383,7 @@ DATABASE_URL=postgresql://USER:PASSWORD@HOST:5432/DATABASE_NAME
 
 # Authentication
 JWT_SECRET=
+COOKIE_SECRET=
 
 # Frontend
 CLIENT_URL=
@@ -409,7 +410,8 @@ VITE_PAYSTACK_PUBLIC_KEY=
 | `NODE_ENV`                 | Application environment (`development` or `production`)                        | Yes                     |
 | `PORT`                     | Port used by the backend server                                                | Yes, defaults to `3000` |
 | `DATABASE_URL`             | PostgreSQL connection string used by Prisma and `pg`                           | Yes                     |
-| `JWT_SECRET`               | Secret used to sign and verify access and refresh JWTs and signed cookies      | Yes                     |
+| `JWT_SECRET`               | Secret used to sign and verify access and refresh JWTs                         | Yes                     |
+| `COOKIE_SECRET`            | Secret used to sign cookies                                                    | Yes                     |
 | `CLIENT_URL`               | Frontend origin allowed by CORS                                                | Yes                     |
 | `BREVO_API_KEY`            | Brevo API key used for verification, password-reset, and transactional emails  | Yes, for email features |
 | `BREVO_SENDER_EMAIL`       | Verified Brevo sender email address                                            | Yes, for email features |
