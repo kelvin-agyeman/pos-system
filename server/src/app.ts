@@ -4,6 +4,7 @@ import morgan from "morgan";
 import helmet from "helmet";
 import notFound from "./middleware/notFound";
 import errorHandlerMiddleware from "./middleware/errorHandler.middleware";
+import healthRouter from "./routes/health.routes";
 import authRouter from "./routes/auth.routes";
 import customerRouter from "./routes/customer.routes";
 import productRouter from "./routes/product.routes";
@@ -36,6 +37,7 @@ app.use(
   }),
 );
 
+app.use("/api/v1/health", healthRouter);
 app.use("/api/v1/auth", authRouter);
 app.use("/api/v1/customers", customerRouter);
 app.use("/api/v1/products", productRouter);
